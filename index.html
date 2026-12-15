@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="읽기 좋은 코드와 사용하기 좋은 화면을 만드는 개발자 노윤서의 포트폴리오입니다."
+    />
+    <meta name="theme-color" content="#090a0d" />
+    <title>노윤서 | TECH FOLIO 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="scroll-progress" aria-hidden="true"></div>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="wordmark" href="#home" aria-label="맨 위로 이동">
+          <span class="wordmark-mark">N</span>
+          <span>NO YUN SEO<br />TECH FOLIO / 2026</span>
+        </a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="메뉴 열기"
+        >
+          <span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="주요 메뉴">
+          <a href="#about">ABOUT <span>01</span></a>
+          <a href="#work">PORTFOLIO <span>02</span></a>
+          <a href="#notes">AWARDS <span>03</span></a>
+        </nav>
+        <a class="header-contact" href="mailto:rys090109@gmail.com">CONTACT <span aria-hidden="true">↗</span></a>
+      </header>
+
+      <main>
+        <section class="hero" id="home" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="status-dot"></span> HELLO, WORLD — THIS IS ME</p>
+            <h1 id="hero-title">
+              안녕하세요,<br />
+              <span class="title-line"><span class="accent-text">노윤서</span>입니다<span class="period">.</span></span>
+            </h1>
+            <p class="hero-description">
+              <span class="placeholder">읽기 좋은 코드로 웹을 만들고, 쓰기 좋은 화면으로 사용자를 배려합니다.</span><br />
+              <span class="muted">BACKEND · FRONTEND · DATABASE</span>
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#about">
+                저를 소개할게요 <span aria-hidden="true">↘</span>
+              </a>
+              <a class="text-link" href="#work">작업 구경하기 <span aria-hidden="true">↗</span></a>
+            </div>
+            <div class="hero-index"><span>SCROLL TO EXPLORE</span><span class="index-rule"></span><span>01 / 05</span></div>
+          </div>
+
+          <div class="hero-art" aria-label="추상적인 입체 구체 그래픽" role="img">
+            <div class="art-caption art-caption-top">TECH FOLIO<br />2026</div>
+            <canvas class="scene-canvas" aria-hidden="true"></canvas>
+            <div class="scene-fallback" aria-hidden="true"></div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+            <div class="orbit orbit-three"></div>
+            <div class="art-cross cross-one"></div>
+            <div class="art-cross cross-two"></div>
+            <div class="art-caption art-caption-bottom"><span>PYTHON · NODE.JS</span><span>REACT · MYSQL</span></div>
+            <span class="art-coordinate">CODE<br />&amp; CRAFT</span>
+          </div>
+          <div class="hero-side-label">A SPACE TO INTRODUCE MYSELF</div>
+        </section>
+
+        <section class="about section-block" id="about" aria-labelledby="about-title">
+          <div class="story-heading" data-reveal>
+            <p class="eyebrow"><span>01</span> A LITTLE ABOUT ME</p>
+            <h2 id="about-title">코드와 화면,<br /><span class="muted">사용자를 생각합니다.</span></h2>
+            <p>읽기 좋은 코드를 쓰고, 사용하기 편한 화면을 만들기 위해 다양한 웹 기술과 데이터베이스를 활용합니다.</p>
+          </div>
+          <div class="story-layout">
+            <div class="story-visual" aria-hidden="true">
+              <canvas class="scene-canvas"></canvas>
+              <div class="scene-fallback"></div>
+              <div class="story-visual-label"><span>AN ONGOING STUDY</span><span class="scene-chapter">01 / 05</span></div>
+              <span class="story-coordinate">SCROLL<br />TO EXPLORE</span>
+            </div>
+            <div class="story-chapters">
+              <article class="story-chapter is-active" data-chapter="0">
+                <p class="chapter-index">01 <span>ABOUT</span></p>
+                <h3>읽기 좋은 코드,<br />쓰기 좋은 화면.</h3>
+                <p>웹을 만드는 과정에서 코드의 가독성과 사용자의 편리함을 함께 고민합니다.</p>
+                <div class="chapter-tags"><span>노윤서</span><span>웹 개발</span></div>
+              </article>
+              <article class="story-chapter" data-chapter="1">
+                <p class="chapter-index">02 <span>BACK-END</span></p>
+                <h3>다양한 언어로<br />서비스를 구현합니다.</h3>
+                <p>백엔드 개발에 C, Java, Python, Node.js를 사용합니다.</p>
+                <div class="chapter-tags"><span>C</span><span>JAVA</span><span>PYTHON</span><span>NODE.JS</span></div>
+              </article>
+              <article class="story-chapter" data-chapter="2">
+                <p class="chapter-index">03 <span>FRONT-END &amp; DATA</span></p>
+                <h3>화면부터 데이터까지<br />연결합니다.</h3>
+                <p>HTML, CSS, JavaScript, React로 화면을 만들고 MySQL 데이터베이스를 활용합니다.</p>
+                <div class="chapter-tags"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span><span>REACT</span><span>MYSQL</span></div>
+              </article>
+              <article class="story-chapter" data-chapter="3">
+                <p class="chapter-index">04 <span>PROBLEM SOLVING</span></p>
+                <h3>문제의 원인을 찾아<br />사용 경험을 개선합니다.</h3>
+                <p>라우팅 충돌, 영양 정보 계산, 반응형 화면의 단서 위치처럼 실제 구현 중 만난 문제를 추적하고 해결했습니다.</p>
+                <div class="chapter-tags"><span>TROUBLESHOOTING</span><span>RESPONSIVE UI</span></div>
+              </article>
+              <article class="story-chapter" data-chapter="4">
+                <p class="chapter-index">05 <span>PROJECTS</span></p>
+                <h3>정보를 더 잘 찾고,<br />더 편하게 쓰도록.</h3>
+                <p>카페 탐색, 일본 여행 정보, 인터랙티브 추리 게임 등 서로 다른 문제를 웹 프로젝트로 풀어갑니다.</p>
+                <div class="chapter-tags"><span>WEB APPS</span><span>USER EXPERIENCE</span></div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="work section-block" id="work" aria-labelledby="work-title">
+          <div class="work-heading" data-reveal>
+            <div>
+              <p class="eyebrow"><span>02</span> PROJECTS</p>
+              <h2 id="work-title">만들고,<br /><span class="muted">배운 것들.</span></h2>
+            </div>
+            <p class="work-intro">프로젝트와 함께<br />문제를 해결한 과정도 기록합니다.</p>
+          </div>
+          <div class="project-list">
+            <article class="project-card project-card-one" data-reveal>
+              <div class="project-visual visual-one" aria-hidden="true">
+                <span class="visual-shape shape-one"></span>
+                <span class="visual-shape shape-two"></span>
+                <span class="visual-grid"></span>
+                <span class="visual-label">PROJECT / 001</span>
+              </div>
+              <div class="project-info">
+                <div class="project-title">
+                  <span class="project-type">CAFE SEARCH · WEB PLATFORM</span>
+                  <h3>COPPIN</h3>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+                <p class="project-summary">프랜차이즈 커피의 카페인·가격·영양 정보를 비교하고 주변 카페를 검색하는 웹 플랫폼입니다.</p>
+                <div class="project-specs">
+                  <span>PERIOD<strong>2026.03.31—2026.11.18</strong></span>
+                </div>
+                <ul class="project-features">
+                  <li>카페인·가격·영양 성분 비교</li>
+                  <li>커피 검색과 상세 정보, 주변 카페 탐색</li>
+                  <li>오늘의 추천 커피와 프로모션 정보</li>
+                </ul>
+                <details class="project-troubleshooting">
+                  <summary>트러블슈팅 · 커피 상세 라우팅</summary>
+                  <div class="troubleshooting-grid">
+                    <p><strong>문제</strong>/coffee/:id로 이동할 때 상세 화면 대신 중복 화면이 표시됐습니다.</p>
+                    <p><strong>원인</strong>같은 경로가 Coming_Soon과 Coffee_Detail에 중복 연결돼 있었습니다.</p>
+                    <p><strong>해결</strong>Coming_Soon 라우트를 제거하고 Coffee_Detail을 연결했습니다.</p>
+                    <p><strong>결과</strong>커피 ID에 맞는 상세 정보와 관련 카페가 표시되도록 라우팅을 정리했습니다.</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+            <article class="project-card project-card-two" data-reveal>
+              <div class="project-visual visual-two" aria-hidden="true">
+                <span class="visual-shape shape-three"></span>
+                <span class="visual-shape shape-four"></span>
+                <span class="visual-grid"></span>
+                <span class="visual-label">PROJECT / 002</span>
+              </div>
+              <div class="project-info">
+                <div class="project-title">
+                  <span class="project-type">JAPAN TRAVEL · WEB PLATFORM</span>
+                  <h3>Konbip</h3>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+                <p class="project-summary">일본 여행 중 편의점 상품 조합과 정보를 찾고, 레시피와 영양 정보를 나누는 플랫폼입니다.</p>
+                <div class="project-specs">
+                  <span>PERIOD<strong>2026.11.09—2026.11.24</strong></span>
+                </div>
+                <ul class="project-features">
+                  <li>편의점 레시피 검색·필터와 상품별 영양 정보</li>
+                  <li>좋아요·댓글·즐겨찾기, 조회수·별점 기반 랭킹</li>
+                  <li>레시피·리뷰 관리 및 회원 프로필 관리</li>
+                </ul>
+                <details class="project-troubleshooting">
+                  <summary>트러블슈팅 · 영양 정보 재계산</summary>
+                  <div class="troubleshooting-grid">
+                    <p><strong>문제</strong>레시피 상품 수량을 바꿔도 영양 성분이 정확하게 반영되지 않았습니다.</p>
+                    <p><strong>원인</strong>상품의 기본 영양 성분만 계산해 변경된 수량이 합산되지 않았습니다.</p>
+                    <p><strong>해결</strong>선택 수량을 기준으로 총 영양 성분을 다시 계산하도록 로직을 수정했습니다.</p>
+                    <p><strong>결과</strong>수량 변경 시 영양 정보가 실시간으로 반영되도록 개선했습니다.</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+            <article class="project-card project-card-three" data-reveal>
+              <div class="project-visual visual-three" aria-hidden="true">
+                <span class="visual-shape shape-five"></span>
+                <span class="visual-shape shape-six"></span>
+                <span class="visual-grid"></span>
+                <span class="visual-label">PROJECT / 003</span>
+              </div>
+              <div class="project-info">
+                <div class="project-title">
+                  <span class="project-type">INTERACTIVE · MYSTERY GAME</span>
+                  <h3>범인을 찾아라</h3>
+                </div>
+                <span class="project-arrow" aria-hidden="true">↗</span>
+                <p class="project-summary">사건 현장을 탐색해 단서를 찾고 범인을 추리하는 인터랙티브 웹게임입니다.</p>
+                <div class="project-specs">
+                  <span>PERIOD<strong>2026.11.09—2026.11.24</strong></span>
+                </div>
+                <ul class="project-features">
+                  <li>배경 속 단서 영역을 탐색하고 힌트 확인</li>
+                  <li>화면 크기가 바뀌어도 단서를 같은 위치에 표시</li>
+                  <li>단서를 모아 범인을 추리하는 플레이</li>
+                </ul>
+                <details class="project-troubleshooting">
+                  <summary>트러블슈팅 · 반응형 단서 위치</summary>
+                  <div class="troubleshooting-grid">
+                    <p><strong>문제</strong>화면 크기가 바뀌면 단서 영역이 배경 이미지에서 벗어났습니다.</p>
+                    <p><strong>원인</strong>단서 위치와 크기를 고정 픽셀 값으로 지정했습니다.</p>
+                    <p><strong>해결</strong>배경 이미지 크기에 비례하는 상대 좌표로 변경했습니다.</p>
+                    <p><strong>결과</strong>다양한 화면에서도 단서가 이미지의 같은 위치에 유지됩니다.</p>
+                  </div>
+                </details>
+              </div>
+            </article>
+          </div>
+          <p class="section-footnote" data-reveal><span>NOTE</span> 프로젝트가 더 필요하면 이 카드 블록을 복사해 추가하세요.</p>
+        </section>
+
+        <section class="notes section-block" id="notes" aria-labelledby="notes-title">
+          <div class="notes-heading" data-reveal>
+            <div>
+              <p class="eyebrow"><span>03</span> AWARDS & CERTIFICATES</p>
+              <h2 id="notes-title">수상과<br /><span class="muted">자격·수료.</span></h2>
+            </div>
+            <p>포트폴리오에 정리한 수상, 자격증, 수료증과 임명장입니다.</p>
+          </div>
+          <div class="note-list">
+            <article class="note-item" data-reveal>
+              <span>AWARD</span>
+              <h3>미림 해커톤 3등</h3>
+              <p>미림 해커톤에서 3등을 수상했습니다.</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>AWARD</span>
+              <h3>성공적인 직업생활 교과 우수상</h3>
+              <p>성공적인 직업생활 교과에서 우수상을 받았습니다.</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>CERTIFICATE</span>
+              <h3>MOS365</h3>
+              <p>자격증</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>APPOINTMENT</span>
+              <h3>미림마이스터고 홍보단 임명장</h3>
+              <p>미림마이스터고 홍보단으로 임명되었습니다.</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>COMPLETION</span>
+              <h3>2025 AI 지니어스</h3>
+              <p>수료증</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>COMPLETION</span>
+              <h3>2025 구글 ESG</h3>
+              <p>수료증</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+            <article class="note-item" data-reveal>
+              <span>COMPLETION</span>
+              <h3>2026 AI 지니어스</h3>
+              <p>수료증</p>
+              <span class="note-arrow" aria-hidden="true">↗</span>
+            </article>
+          </div>
+        </section>
+
+        <section class="contact section-block" id="contact" aria-labelledby="contact-title">
+          <div class="contact-orb" aria-hidden="true"></div>
+          <div class="contact-content" data-reveal>
+            <p class="eyebrow"><span>04</span> SAY HELLO</p>
+            <h2 id="contact-title">이야기를<br />나눠볼까요<span class="accent-text">?</span></h2>
+            <p>프로젝트 이야기를 나누고 싶다면 이메일이나 GitHub로 연락해 주세요.</p>
+            <div class="contact-links">
+              <a class="button button-primary contact-button" href="mailto:rys090109@gmail.com">
+                이메일 보내기 <span aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-github" href="https://github.com/rys090109" target="_blank" rel="noopener noreferrer">
+                GitHub @rys090109 <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+          <div class="contact-side">OPEN TO<br />GOOD CONVERSATIONS</div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <a class="footer-brand" href="#home">노윤서 <span>© <span id="current-year">2026</span></span></a>
+        <p>읽기 좋은 코드로 웹을 만들고, 사용자를 배려합니다.</p>
+        <a class="back-to-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+      </footer>
+    </div>
+  </body>
+</html>
